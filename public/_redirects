@@ -1,0 +1,5 @@
+https://arthaud.dev/*            https://arthaudproust.fr/:splat               301!
+https://github.arthaud.dev/*     https://github.com/arthaud-proust/:splat      301!
+https://archive.arthaud.dev/*    https://github.com/arthaud-proust-archive/:splat  301!
+https://linkedin.arthaud.dev/*   https://www.linkedin.com/in/arthaud-proust/   301!
+https://passeport.arthaud.dev/*  https://arthaudproust.fr/competences/         301!
